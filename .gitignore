@@ -1,0 +1,61 @@
+# === macOS system files ===
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+Icon?
+
+# === Windows system files ===
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# === Linux system files ===
+*~
+.nfs*
+
+# === Obsidian Vault Files to Ignore ===
+# .obsidian/cache/
+# .obsidian/workspace.json
+# .obsidian/graph.json
+# .obsidian/backups/
+.obsidian/*
+
+# Optionally keep hotkeys and plugin settings
+# Uncomment these if you want to track them
+.obsidian/hotkeys.json
+.obsidian/plugins/
+.obsidian/appearance.json
+
+# === Editor temporary/backup files ===
+*.bak
+*.tmp
+*.temp
+*.swp
+*.swo
+*.swn
+*.lock
+
+# === Logs ===
+*.log
+
+# === VS Code / IDEs ===
+.vscode/
+.idea/
+
+# === Node modules or build output (if scripting) ===
+node_modules/
+dist/
+
+# === Node (if you ever add plugins or scripts) ===
+node_modules/
+npm-debug.log*
+
+# === Python (if you use scripts) ===
+__pycache__/
+*.py[cod]
+
+# google drive
+.tmp.*
